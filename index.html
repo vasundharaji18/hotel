@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodie Resort &amp; Celebrations — Pure bhi, Hygienic bhi | Crafted Celebration</title>
+    <meta
+      name="description"
+      content="Foodie Resort & Celebrations — Pure bhi, Hygienic bhi. Luxury resort, fine dining restaurant, grand wedding hall, swimming pool, birthday parties, and private events."
+    />
+
+    <!-- Google Fonts: Editorial Serif + Clean Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="./styles.css" />
+
+    <!-- Libraries via CDN for 3D Water, GSAP ScrollTrigger, Lenis Smooth Scroll & Icons -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js" defer></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <!-- Luxury Opening Curtain Preloader -->
+    <div id="luxury-preloader" class="preloader" aria-hidden="true">
+      <div class="preloader-glow"></div>
+      <div class="preloader-card">
+        <div class="preloader-logo-box">
+          <img src="./media/foodie-logo.png" alt="Foodie Resort Logo" />
+        </div>
+        <p class="font-editorial preloader-title">Foodie Resort &amp; Celebrations</p>
+        <p class="preloader-subtitle">Pure bhi, Hygienic bhi. &bull; Crafted Celebration</p>
+        <div class="preloader-bar-track">
+          <div class="preloader-bar-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Top Reading Progress Hairline & Desktop Luxury Cursor -->
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+    <div id="luxury-cursor" class="luxury-cursor" aria-hidden="true"></div>
+
+    <!-- Sticky Glassmorphism Navigation -->
+    <header id="site-header" class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand-link" data-nav="#home">
+          <div class="brand-badge">
+            <img src="./media/foodie-logo.png" alt="Foodie Resort" />
+          </div>
+          <div class="brand-text">
+            <span class="font-editorial brand-name">Foodie Resort</span>
+            <span class="brand-tag">Pure bhi, Hygienic bhi.</span>
+          </div>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <a href="#home" data-nav="#home">Home</a>
+          <a href="#about" data-nav="#about">About</a>
+          <a href="#experiences" data-nav="#experiences">Experiences</a>
+          <a href="#swimming-pool" data-nav="#swimming-pool">Swimming Pool</a>
+          <a href="#restaurant" data-nav="#restaurant">Restaurant</a>
+          <a href="#weddings" data-nav="#weddings">Weddings</a>
+          <a href="#celebrations" data-nav="#celebrations">Celebrations</a>
+          <a href="#gallery" data-nav="#gallery">Gallery</a>
+          <a href="#contact" data-nav="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn-forest btn-sm hide-mobile" data-book="Wedding &amp; Reception">
+            <span>Book Now</span>
+            <i data-lucide="arrow-up-right" class="icon-sm"></i>
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <i data-lucide="menu" id="menu-icon-open"></i>
+            <i data-lucide="x" id="menu-icon-close" class="hidden"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+        <a href="#home" data-nav="#home"><span>Home</span><i data-lucide="arrow-up-right"></i></a>
+        <a href="#about" data-nav="#about"><span>About</span><i data-lucide="arrow-up-right"></i></a>
+        <a href="#experiences" data-nav="#experiences"><span>Experiences</span><i data-lucide="arrow-up-right"></i></a>
+        <a href="#swimming-pool" data-nav="#swimming-pool"><span>Swimming Pool</span><i data-lucide="arrow-up-right"></i></a>
+        <a href="#restaurant" data-nav="#restaurant"><span>Restaurant</span><i data-lucide="arrow-up-right"></i></a>
+        <a href="#weddings" data-nav="#weddings"><span>Weddings</span><i data-lucide="arrow-up-right"></i></a>
+        <a href="#celebrations" data-nav="#celebrations"><span>Celebrations</span><i data-lucide="arrow-up-right"></i></a>
+        <a href="#gallery" data-nav="#gallery"><span>Gallery</span><i data-lucide="arrow-up-right"></i></a>
+        <a href="#contact" data-nav="#contact"><span>Contact</span><i data-lucide="arrow-up-right"></i></a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn btn-forest btn-full" data-book="Wedding &amp; Reception">
+          <span>Book Now</span>
+          <i data-lucide="arrow-up-right" class="icon-sm"></i>
+        </button>
+        <div class="mobile-emails">
+          <a href="mailto:director@craftedcelebration.in">
+            <i data-lucide="mail" class="icon-xs"></i> director@craftedcelebration.in
+          </a>
+          <a href="mailto:goyal.abhishek03@gmail.com">
+            <i data-lucide="mail" class="icon-xs"></i> goyal.abhishek03@gmail.com
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section id="home" class="hero-section">
+        <div class="hero-bg-wrap">
+          <img
+            src="./media/hero-pool-resort.jpg"
+            alt="Foodie Resort & Crafted Celebration twilight infinity pool and estate"
+            class="hero-bg-img"
+          />
+          <div class="hero-scrim"></div>
+          <div class="hero-radial"></div>
+        </div>
+
+        <!-- Interactive Three.js 3D Pool Water Ripple Canvas -->
+        <div id="hero-water-zone" class="water-canvas-layer hero-water-layer">
+          <canvas id="hero-water-canvas"></canvas>
+          <div class="water-fallback"></div>
+        </div>
+
+        <div id="hero-content" class="hero-content">
+          <div class="hero-badge hero-reveal">
+            <i data-lucide="sparkles" class="icon-xs text-gold"></i>
+            <span>Luxury Resort &amp; Celebration Destination</span>
+          </div>
+
+          <h1 class="font-editorial hero-title hero-reveal">
+            WHERE LUXURY MEETS <span class="italic text-gold-light">CELEBRATION</span>
+          </h1>
+
+          <p class="hero-subtitle hero-reveal">
+            An Extraordinary Destination for Every Occasion.
+          </p>
+
+          <div class="hero-ctas hero-reveal">
+            <button type="button" class="btn btn-coral btn-lg" data-book="Wedding &amp; Reception">
+              <span>Book Your Experience</span>
+              <i data-lucide="arrow-up-right" class="icon-sm"></i>
+            </button>
+            <button type="button" class="btn btn-glass-ivory btn-lg" data-nav="#experiences">
+              <span>Explore Experience</span>
+            </button>
+            <button type="button" class="btn btn-glass-aqua btn-lg" data-nav="#videos">
+              <i data-lucide="play" class="icon-xs"></i>
+              <span>Watch Films</span>
+            </button>
+          </div>
+        </div>
+
+        <a href="#experiences" class="scroll-indicator" data-nav="#experiences">
+          <span>Scroll</span>
+          <div class="scroll-circle">
+            <i data-lucide="arrow-down" class="icon-xs"></i>
+          </div>
+        </a>
+      </section>
+
+      <!-- 01: LUXURY RESORT EXPERIENCE -->
+      <section id="experiences" class="section section-ivory">
+        <div class="container">
+          <div class="grid-12 items-end gap-lg">
+            <div class="col-span-7">
+              <p class="eyebrow eyebrow-forest reveal-up">01 &mdash; The Resort Experience</p>
+              <h2 class="font-editorial section-title reveal-up">
+                Architecture of Calm, <span class="italic text-gold">Stage for Joy.</span>
+              </h2>
+            </div>
+            <div class="col-span-5 reveal-up">
+              <p class="body-copy">
+                Designed with the poise of an international retreat and the warmth of personal
+                hospitality, our property transitions effortlessly from sun-drenched poolside
+                afternoons to unforgettable evening celebrations.
+              </p>
+              <div class="action-row">
+                <button type="button" class="btn btn-forest" data-book="Resort Stay &amp; Dining">
+                  <span>Reserve Your Stay</span>
+                  <i data-lucide="arrow-up-right" class="icon-sm"></i>
+                </button>
+                <button type="button" class="link-underline" data-nav="#gallery">
+                  View Property Gallery
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Asymmetric Resort Photography + Walkthrough Video -->
+          <div class="grid-12 gap-lg mt-xl items-start">
+            <div class="col-span-8 stack-md">
+              <div class="tilt-card reveal-curtain">
+                <div class="media-card aspect-16-85">
+                  <img
+                    src="./media/foodie-resort-panoramic.jpg"
+                    alt="Foodie Resort panoramic exterior featuring the iconic pyramid hall, palm trees, and sunset sky"
+                    class="parallax-img"
+                    loading="lazy"
+                  />
+                  <div class="media-gradient-dark"></div>
+                  <div class="media-caption-row">
+                    <span>Foodie Resort Estate &bull; Restaurant, Wedding Hall &amp; Celebrations</span>
+                    <span class="hairline-gold"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid-2 gap-md">
+                <div class="media-card aspect-16-10">
+                  <img
+                    src="./media/foodie-resort-wing.jpg"
+                    alt="Foodie Resort cottages, garden pavilions, and guest wing"
+                    loading="lazy"
+                  />
+                  <div class="media-gradient-dark"></div>
+                  <p class="font-editorial media-card-title">Cottages, Garden Pavilions &amp; Suites</p>
+                </div>
+                <div class="media-card aspect-16-10">
+                  <img
+                    src="./media/resort-sanctuary.jpg"
+                    alt="Luxury resort courtyard and suites"
+                    loading="lazy"
+                  />
+                  <div class="media-gradient-dark"></div>
+                  <p class="font-editorial media-card-title">Sunlit Retreats &amp; Hospitality</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-span-4 stack-md">
+              <div
+                class="video-card"
+                data-video-player
+                data-src="./media/resort-video-6.mp4"
+                data-poster="./media/foodie-resort-wing.jpg"
+                data-title="Resort &amp; Poolside Celebration Tour"
+                data-category="Venue Walkthrough"
+                data-aspect="aspect-9-16"
+              ></div>
+
+              <div class="info-box-sage">
+                <p class="eyebrow eyebrow-forest">One Destination, Every Gathering</p>
+                <p class="body-copy-sm">
+                  Whether you arrive for a peaceful getaway, a candlelit family dinner, or a
+                  grand celebration with your loved ones, every corner is tailored to feel
+                  effortlessly welcoming.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 Pillars -->
+          <div class="pillars-grid mt-xl">
+            <button type="button" class="pillar-card" data-nav="#about">
+              <div class="pillar-top">
+                <div class="pillar-icon"><i data-lucide="compass"></i></div>
+                <i data-lucide="arrow-up-right" class="pillar-arrow"></i>
+              </div>
+              <h3 class="font-editorial">Resort Sanctuary</h3>
+              <p>Sunlit stone courtyards, tranquil gardens, and serene spaces curated for restorative stays.</p>
+            </button>
+
+            <button type="button" class="pillar-card" data-nav="#swimming-pool">
+              <div class="pillar-top">
+                <div class="pillar-icon"><i data-lucide="waves"></i></div>
+                <i data-lucide="arrow-up-right" class="pillar-arrow"></i>
+              </div>
+              <h3 class="font-editorial">Aqua Poolside</h3>
+              <p>An expansive swimming pool crafted for morning serenity, family leisure, and twilight pool parties.</p>
+            </button>
+
+            <button type="button" class="pillar-card" data-nav="#restaurant">
+              <div class="pillar-top">
+                <div class="pillar-icon"><i data-lucide="utensils-crossed"></i></div>
+                <i data-lucide="arrow-up-right" class="pillar-arrow"></i>
+              </div>
+              <h3 class="font-editorial">Fine Dining</h3>
+              <p>Candlelit hospitality and thoughtfully prepared cuisine for intimate dinners and celebratory feasts.</p>
+            </button>
+
+            <button type="button" class="pillar-card" data-nav="#weddings">
+              <div class="pillar-top">
+                <div class="pillar-icon"><i data-lucide="crown"></i></div>
+                <i data-lucide="arrow-up-right" class="pillar-arrow"></i>
+              </div>
+              <h3 class="font-editorial">Grand Celebrations</h3>
+              <p>From emotional weddings and milestone birthdays to corporate galas and family functions.</p>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02: SWIMMING POOL -->
+      <section id="swimming-pool" class="section section-teal">
+        <div id="pool-water-zone" class="water-canvas-layer pool-water-layer">
+          <canvas id="pool-water-canvas"></canvas>
+          <div class="water-fallback"></div>
+        </div>
+        <div class="teal-scrim"></div>
+
+        <div class="container relative z-10">
+          <div class="flex-between-end gap-lg">
+            <div>
+              <div class="eyebrow-dot">
+                <span class="aqua-dot"></span>
+                <span>02 &mdash; The Swimming Pool</span>
+              </div>
+              <h2 class="font-editorial section-title text-ivory mt-sm">
+                Luminous <span class="italic text-aqua-light">Aqua</span> Horizons
+              </h2>
+            </div>
+            <p class="body-copy text-ivory-soft max-w-lg">
+              Move your cursor across the water surface or choose an atmosphere to discover
+              how our swimming pool elevates daytime leisure and celebration nights alike.
+            </p>
+          </div>
+
+          <div class="grid-12 gap-lg mt-lg items-start">
+            <div class="col-span-8 pool-showcase-card">
+              <div class="grid-2-split">
+                <div class="pool-visual-pane">
+                  <img
+                    id="pool-mode-img"
+                    src="./media/swimming-pool.jpg"
+                    alt="Aqua blue luxury swimming pool surrounded by cabanas and stone terraces"
+                    loading="lazy"
+                  />
+                  <div class="pool-visual-gradient"></div>
+                  <div class="pill-badge-aqua">Interactive 3D Water Zone</div>
+                </div>
+
+                <div class="pool-details-pane">
+                  <div>
+                    <div class="pool-tabs" role="tablist" aria-label="Swimming pool experiences">
+                      <button type="button" class="pool-tab active" data-pool-mode="leisure">
+                        <i data-lucide="waves" class="icon-xs"></i>
+                        <span>Pool Experience</span>
+                      </button>
+                      <button type="button" class="pool-tab" data-pool-mode="family">
+                        <i data-lucide="users" class="icon-xs"></i>
+                        <span>Family &amp; Group Experience</span>
+                      </button>
+                      <button type="button" class="pool-tab" data-pool-mode="party">
+                        <i data-lucide="sparkles" class="icon-xs"></i>
+                        <span>Pool Parties</span>
+                      </button>
+                    </div>
+
+                    <div class="mt-lg">
+                      <h3 id="pool-mode-title" class="font-editorial pool-headline">
+                        Crystal Aqua Waters &amp; Cabana Serenity
+                      </h3>
+                      <p id="pool-mode-desc" class="body-copy-sm text-ivory-soft mt-sm">
+                        Immerse yourself in expansive aqua-blue waters bordered by sunlit marble decks,
+                        shaded loungers, and open-air pavilions designed for unhurried resort relaxation.
+                      </p>
+                    </div>
+
+                    <div class="pool-meta-grid">
+                      <div>
+                        <span class="meta-label">Atmosphere</span>
+                        <span class="meta-val">Daytime Leisure &amp; Evening Glow</span>
+                      </div>
+                      <div>
+                        <span class="meta-label">Hosted Gatherings</span>
+                        <span class="meta-val">Families, Groups &amp; Pool Parties</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mt-lg">
+                    <button type="button" class="btn btn-coral" data-book="Pool Party">
+                      <span>Explore Pool Experience</span>
+                      <i data-lucide="arrow-up-right" class="icon-sm"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-span-4">
+              <div
+                class="video-card"
+                data-video-player
+                data-src="./media/resort-video-5.mp4"
+                data-poster="./media/swimming-pool.jpg"
+                data-title="Swimming Pool &amp; Palm Sanctuary Escape"
+                data-category="Real Pool Film"
+                data-aspect="aspect-9-16"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03: RESTAURANT & FINE DINING -->
+      <section id="restaurant" class="section section-cream">
+        <div class="container">
+          <div class="grid-12 items-center gap-xl">
+            <div class="col-span-5">
+              <p class="eyebrow eyebrow-forest">03 &mdash; Restaurant &amp; Fine Dining</p>
+              <h2 class="font-editorial section-title">
+                Pure bhi, Hygienic bhi. <span class="italic text-gold">Shared at the Table.</span>
+              </h2>
+              <p class="body-copy mt-md">
+                From sunlit lunches beside the courtyard to candlelit multi-course evenings
+                beneath stone arches, our restaurant transforms every meal into an occasion
+                worth savoring.
+              </p>
+
+              <div class="feature-list mt-lg">
+                <div class="feature-row">
+                  <div class="feature-icon"><i data-lucide="utensils"></i></div>
+                  <div>
+                    <h3 class="font-editorial">Restaurant Interiors &amp; Terrace</h3>
+                    <p>Open-air arched pavilions with warm ambient lanterns, soft linens, and tranquil views across illuminated water.</p>
+                  </div>
+                </div>
+                <div class="feature-row">
+                  <div class="feature-icon"><i data-lucide="wine"></i></div>
+                  <div>
+                    <h3 class="font-editorial">Curated Culinary Presentation</h3>
+                    <p>Freshly prepared seasonal courses and signature pairings crafted for celebratory evenings and refined palates.</p>
+                  </div>
+                </div>
+                <div class="feature-row">
+                  <div class="feature-icon"><i data-lucide="heart-handshake"></i></div>
+                  <div>
+                    <h3 class="font-editorial">Family Dining &amp; Special Occasions</h3>
+                    <p>Unhurried table hospitality tailored for intimate dinners, multi-generational family gatherings, and private toasts.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-lg">
+                <button type="button" class="btn btn-coral btn-lg" data-book="Resort Stay &amp; Dining">
+                  <span>Discover Dining</span>
+                  <i data-lucide="arrow-up-right" class="icon-sm"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="col-span-7">
+              <div class="tilt-card reveal-curtain">
+                <div class="media-card aspect-16-11">
+                  <img
+                    src="./media/restaurant-dining.jpg"
+                    alt="Luxury fine dining restaurant with warm candlelight and champagne gold accents"
+                    loading="lazy"
+                  />
+                  <div class="media-gradient-dark"></div>
+                </div>
+              </div>
+
+              <div class="dining-inset-row">
+                <div class="media-card dining-inset-photo aspect-16-11">
+                  <img
+                    src="./media/foodie-pyramid-hall.jpg"
+                    alt="Foodie iconic pyramid restaurant exterior framed by palm trees at golden hour"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="dining-promise-card">
+                  <div class="dining-logo-box">
+                    <img src="./media/foodie-logo.png" alt="Foodie Resort" />
+                  </div>
+                  <div>
+                    <span class="eyebrow-xs">Iconic Foodie Dining</span>
+                    <p class="font-editorial dining-promise-text">
+                      Pure &amp; hygienic kitchen serving families, private tables &amp; events.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04: WEDDINGS & GRAND WEDDING HALL -->
+      <section id="weddings" class="section section-emerald">
+        <div class="emerald-glow"></div>
+        <div class="container relative z-10">
+          <div class="center-header">
+            <div class="eyebrow eyebrow-gold justify-center">
+              <i data-lucide="sparkles" class="icon-xs"></i>
+              <span>04 &mdash; Weddings &amp; Grand Wedding Hall</span>
+            </div>
+            <h2 class="font-editorial section-title text-ivory mt-sm">
+              Timeless Vows Beneath <span class="italic text-gold-light">Candlelit Grandeur.</span>
+            </h2>
+            <p class="body-copy text-ivory-soft max-w-2xl mx-auto mt-md">
+              Every glance down the aisle, every floral arch, and every toast deserves a
+              setting filled with grace, emotion, and effortless elegance.
+            </p>
+          </div>
+
+          <div class="grid-12 gap-lg mt-xl">
+            <div class="col-span-8">
+              <div class="tilt-card">
+                <div class="media-card aspect-16-10 border-gold">
+                  <img
+                    src="./media/wedding-hall.jpg"
+                    alt="Grand luxury wedding hall illuminated with chandeliers, floral arches, and warm gold drapery"
+                    loading="lazy"
+                  />
+                  <div class="media-gradient-deep"></div>
+                  <div class="media-bottom-text">
+                    <span class="eyebrow-xs text-gold-light">The Grand Wedding Hall</span>
+                    <p class="font-editorial text-ivory text-2xl">
+                      Crystal Chandeliers, Draped Silk &amp; Floral Architecture
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-span-4">
+              <div class="tilt-card h-full">
+                <div class="media-card aspect-4-3 h-full border-gold">
+                  <img
+                    src="./media/gallery-wedding-details.jpg"
+                    alt="Romantic candlelit wedding ceremony stage and floral aisle arrangement"
+                    loading="lazy"
+                  />
+                  <div class="media-gradient-deep"></div>
+                  <div class="media-bottom-text">
+                    <span class="eyebrow-xs text-gold-light">Stage &amp; Aisle Styling</span>
+                    <p class="font-editorial text-ivory text-2xl">
+                      Intimate Rituals &amp; Royal Receptions
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Real Aerial Resort & Wedding Film with Mute/Unmute Below -->
+          <div class="mt-lg">
+            <div
+              class="video-card"
+              data-video-player
+              data-src="./media/resort-video-1.mp4"
+              data-poster="./media/foodie-resort-panoramic.jpg"
+              data-title="Grand Resort, Swimming Pool &amp; Wedding Tour"
+              data-category="Real Property &amp; Wedding Film"
+              data-aspect="aspect-video"
+              data-rotate="-90"
+            ></div>
+          </div>
+
+          <!-- 4 Wedding Pillars -->
+          <div class="pillars-grid mt-xl">
+            <div class="wedding-pillar-card">
+              <span class="font-editorial pillar-num">01</span>
+              <h3 class="font-editorial">Grand Wedding Hall &amp; Lawn</h3>
+              <p>Architectural arches, lofty ceilings, and sweeping celebration grounds ready for majestic vows and receptions.</p>
+            </div>
+            <div class="wedding-pillar-card">
+              <span class="font-editorial pillar-num">02</span>
+              <h3 class="font-editorial">Floral &amp; Stage Decoration</h3>
+              <p>Custom floral installations, draped silk canopies, and elevated stage styling tailored to your wedding palette.</p>
+            </div>
+            <div class="wedding-pillar-card">
+              <span class="font-editorial pillar-num">03</span>
+              <h3 class="font-editorial">Chandelier &amp; Evening Lighting</h3>
+              <p>Warm golden uplighting, crystal chandeliers, and candlelit aisles crafted for unforgettable photographs and emotion.</p>
+            </div>
+            <div class="wedding-pillar-card">
+              <span class="font-editorial pillar-num">04</span>
+              <h3 class="font-editorial">Seamless Event Hospitality</h3>
+              <p>Attentive coordination across pre-wedding rituals, grand processions, dining banquets, and late-night celebrations.</p>
+            </div>
+          </div>
+
+          <div class="center-cta mt-xl">
+            <button type="button" class="btn btn-coral btn-lg" data-book="Wedding &amp; Reception">
+              <span>Plan Your Wedding</span>
+              <i data-lucide="arrow-up-right" class="icon-sm"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05: BIRTHDAY CELEBRATIONS -->
+      <section id="birthdays" class="section section-ivory">
+        <div class="container">
+          <div class="grid-12 items-center gap-xl">
+            <div class="col-span-7">
+              <div class="grid-12 gap-md items-start">
+                <div class="col-span-5">
+                  <div
+                    class="video-card"
+                    data-video-player
+                    data-src="./media/resort-video-2.mp4"
+                    data-poster="./media/birthday-party.jpg"
+                    data-title="Real Birthday Celebration"
+                    data-category="Live Party Reel"
+                    data-aspect="aspect-9-16"
+                  ></div>
+                </div>
+
+                <div class="col-span-7 stack-md">
+                  <div class="tilt-card">
+                    <div class="media-card aspect-16-10">
+                      <img
+                        src="./media/birthday-party.jpg"
+                        alt="Bespoke poolside birthday celebration with sculptural florals and artisanal cake"
+                        loading="lazy"
+                      />
+                      <div class="media-gradient-dark"></div>
+                      <span class="pill-coral">Poolside Milestones</span>
+                    </div>
+                  </div>
+                  <div class="media-card aspect-16-10">
+                    <img
+                      src="./media/gallery-pool-party.jpg"
+                      alt="Evening poolside gathering with warm lantern lighting and lounge seating"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="quote-box-white">
+                    <span class="eyebrow-xs text-coral">Every Age, Every Style</span>
+                    <p class="font-editorial quote-text">
+                      From kids&apos; daytime pool parties to milestone evening soirées.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-span-5">
+              <p class="eyebrow eyebrow-coral">05 &mdash; Birthday Celebrations</p>
+              <h2 class="font-editorial section-title">
+                Celebrate Another Year in <span class="italic text-gold">Effortless Style.</span>
+              </h2>
+              <p class="body-copy mt-md">
+                Host an unforgettable birthday surrounded by loved ones, custom poolside
+                decorations, artisanal celebration cakes, and attentive hospitality that lets
+                you simply enjoy the moment.
+              </p>
+
+              <div class="stack-sm mt-lg">
+                <div class="card-white-soft">
+                  <div class="feature-row">
+                    <div class="feature-icon icon-coral"><i data-lucide="party-popper"></i></div>
+                    <div>
+                      <h3 class="font-editorial">Bespoke Birthday Decorations</h3>
+                      <p>Tailored floral backdrops, warm fairy lighting, and refined color-coordinated table styling.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-white-soft">
+                  <div class="feature-row">
+                    <div class="feature-icon icon-coral"><i data-lucide="cake"></i></div>
+                    <div>
+                      <h3 class="font-editorial">Poolside &amp; Cake Celebrations</h3>
+                      <p>Twilight cake-cutting moments set beside luminous aqua water and glowing deck lanterns.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-white-soft">
+                  <div class="feature-row">
+                    <div class="feature-icon icon-coral"><i data-lucide="users"></i></div>
+                    <div>
+                      <h3 class="font-editorial">Private &amp; Family Arrangements</h3>
+                      <p>Dedicated lounge zones and welcoming dining hospitality for intimate friend circles or whole families.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-lg">
+                <button type="button" class="btn btn-coral btn-lg" data-book="Birthday Celebration">
+                  <span>Celebrate With Us</span>
+                  <i data-lucide="arrow-up-right" class="icon-sm"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06: EVENTS & PRIVATE CELEBRATIONS (3D INTERACTIVE SHOWCASE) -->
+      <section id="celebrations" class="section section-sage">
+        <div class="sage-glow"></div>
+        <div class="container relative z-10">
+          <div class="center-header">
+            <p class="eyebrow eyebrow-forest">06 &mdash; Events &amp; Private Celebrations</p>
+            <h2 class="font-editorial section-title mt-sm">
+              Every Occasion, <span class="italic text-forest">Elevated in 3D Motion.</span>
+            </h2>
+            <p class="body-copy max-w-2xl mx-auto mt-md">
+              Explore our signature celebration formats below &mdash; select any frame in the
+              3D carousel or choose an occasion to preview how the estate comes alive.
+            </p>
+          </div>
+
+          <div class="event-pills mt-lg" id="event-pills">
+            <button type="button" class="event-pill active" data-event-index="0">
+              <i data-lucide="briefcase" class="icon-xs"></i>
+              <span>Corporate Events</span>
+            </button>
+            <button type="button" class="event-pill" data-event-index="1">
+              <i data-lucide="sparkles" class="icon-xs"></i>
+              <span>Private Parties</span>
+            </button>
+            <button type="button" class="event-pill" data-event-index="2">
+              <i data-lucide="users" class="icon-xs"></i>
+              <span>Family Functions</span>
+            </button>
+            <button type="button" class="event-pill" data-event-index="3">
+              <i data-lucide="heart" class="icon-xs"></i>
+              <span>Pre-Wedding Events</span>
+            </button>
+            <button type="button" class="event-pill" data-event-index="4">
+              <i data-lucide="compass" class="icon-xs"></i>
+              <span>Custom Celebrations</span>
+            </button>
+          </div>
+
+          <!-- Interactive 3D Rotating Perspective Carousel -->
+          <div id="events-3d-stage" class="events-3d-stage" aria-label="3D Event Showcase"></div>
+
+          <!-- Synchronized Detail Card -->
+          <div class="event-detail-wrap">
+            <div class="event-detail-card">
+              <div>
+                <span id="event-detail-label" class="eyebrow-xs">Corporate Events</span>
+                <h3 id="event-detail-title" class="font-editorial event-detail-title">
+                  Executive Retreats &amp; Gala Evenings
+                </h3>
+                <p id="event-detail-desc" class="body-copy-sm mt-xs">
+                  Host leadership offsites, team celebrations, and distinguished client evenings
+                  in an inspiring resort setting away from city routine.
+                </p>
+              </div>
+              <button type="button" id="event-inquire-btn" class="btn btn-coral">
+                <span>Inquire Now</span>
+                <i data-lucide="arrow-up-right" class="icon-sm"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Real Corporate & Family Events Video Reels -->
+          <div class="grid-2 max-w-4xl mx-auto mt-xl gap-lg">
+            <div
+              class="video-card"
+              data-video-player
+              data-src="./media/resort-video-7.mp4"
+              data-poster="./media/events-celebration.jpg"
+              data-title="Corporate Meets &amp; Grand Lawn Conferences"
+              data-category="Corporate Events Film"
+              data-aspect="aspect-9-16"
+            ></div>
+            <div
+              class="video-card"
+              data-video-player
+              data-src="./media/resort-video-4.mp4"
+              data-poster="./media/foodie-pyramid-hall.jpg"
+              data-title="Celebrations, Family Poolside &amp; Dining"
+              data-category="Family &amp; Private Events"
+              data-aspect="aspect-9-16"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07: IMMERSIVE PHOTO & VIDEO GALLERY -->
+      <section id="gallery" class="section section-ivory">
+        <div class="container">
+          <div class="flex-between-end gap-lg">
+            <div>
+              <p class="eyebrow eyebrow-forest">07 &mdash; Immersive Photo &amp; Video Gallery</p>
+              <h2 class="font-editorial section-title">
+                Moments Framed in <span class="italic text-gold">Motion &amp; Light.</span>
+              </h2>
+            </div>
+
+            <div class="gallery-filters" role="tablist" aria-label="Gallery category filters">
+              <button type="button" class="filter-pill active" data-filter="All">All</button>
+              <button type="button" class="filter-pill" data-filter="Resort">Resort</button>
+              <button type="button" class="filter-pill" data-filter="Restaurant">Restaurant</button>
+              <button type="button" class="filter-pill" data-filter="Pool">Pool</button>
+              <button type="button" class="filter-pill" data-filter="Wedding">Wedding</button>
+              <button type="button" class="filter-pill" data-filter="Birthday">Birthday</button>
+              <button type="button" class="filter-pill" data-filter="Events">Events</button>
+            </div>
+          </div>
+
+          <!-- Video Gallery Band -->
+          <div id="videos" class="mt-xl">
+            <div class="band-divider">
+              <div class="band-label">
+                <i data-lucide="film" class="icon-sm text-coral"></i>
+                <span>Resort &amp; Celebration Videos</span>
+              </div>
+              <span class="band-hint">Tap <strong>Unmute</strong> below any video to listen with sound</span>
+            </div>
+
+            <div id="gallery-videos-wide" class="mt-md"></div>
+            <div id="gallery-videos-grid" class="grid-3 gap-lg mt-lg"></div>
+          </div>
+
+          <!-- Masonry Photography Grid -->
+          <div class="mt-xl">
+            <div class="band-divider">
+              <div class="band-label">
+                <i data-lucide="image" class="icon-sm text-gold"></i>
+                <span>Photography Showcase</span>
+              </div>
+            </div>
+
+            <div id="gallery-masonry" class="masonry-grid mt-md"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 08: ABOUT US -->
+      <section id="about" class="section section-cream">
+        <div class="container">
+          <div class="grid-12 items-center gap-xl">
+            <div class="col-span-6">
+              <p class="eyebrow eyebrow-forest">08 &mdash; About Foodie Resort &amp; Crafted Celebration</p>
+              <h2 class="font-editorial section-title">
+                A Sanctuary Built for <span class="italic text-gold">Life&apos;s Finest Chapters.</span>
+              </h2>
+              <p class="body-copy mt-md">
+                Foodie Resort &amp; Crafted Celebration brings together a complete hospitality
+                destination &mdash; featuring our signature pure &amp; hygienic restaurant,
+                grand wedding hall, poolside retreat, and dedicated spaces for birthday parties
+                and private events.
+              </p>
+              <p class="body-copy mt-sm">
+                From quiet family retreats and candlelit restaurant evenings to grand weddings,
+                vibrant pool parties, birthdays, and executive gatherings, our team curates an
+                atmosphere defined by grace, comfort, and lasting memory.
+              </p>
+
+              <div class="grid-3 border-top-subtle mt-lg pt-lg gap-md">
+                <div>
+                  <h3 class="font-editorial text-forest text-xl">Gracious Hospitality</h3>
+                  <p class="body-copy-xs mt-xs">
+                    Every arrival is met with calm attentiveness, ensuring guests feel effortlessly cared for from morning leisure to midnight toasts.
+                  </p>
+                </div>
+                <div>
+                  <h3 class="font-editorial text-forest text-xl">Crafted Spaces</h3>
+                  <p class="body-copy-xs mt-xs">
+                    Sunlit courtyards, luminous pool decks, intimate dining pavilions, and grand celebration halls designed to flow harmoniously together.
+                  </p>
+                </div>
+                <div>
+                  <h3 class="font-editorial text-forest text-xl">Personal Celebrations</h3>
+                  <p class="body-copy-xs mt-xs">
+                    No two occasions are alike. Whether hosting an intimate birthday or a multi-day wedding, the estate adapts seamlessly to your vision.
+                  </p>
+                </div>
+              </div>
+
+              <div class="mt-lg">
+                <button type="button" class="btn btn-forest btn-lg" data-book="Custom Celebration">
+                  <span>Begin Planning With Us</span>
+                  <i data-lucide="arrow-up-right" class="icon-sm"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="col-span-6 stack-md">
+              <div class="media-card aspect-16-9 border-gold-soft">
+                <img
+                  src="./media/foodie-resort-panoramic.jpg"
+                  alt="Foodie Resort panoramic estate"
+                  loading="lazy"
+                />
+              </div>
+              <div class="grid-12 gap-md">
+                <div class="col-span-7 media-card aspect-16-10">
+                  <img
+                    src="./media/swimming-pool.jpg"
+                    alt="Aqua blue luxury swimming pool"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="col-span-5 about-promise-card">
+                  <div class="about-logo-box">
+                    <img src="./media/foodie-logo.png" alt="Foodie Resort" />
+                  </div>
+                  <div>
+                    <span class="eyebrow-xs">Our Promise</span>
+                    <p class="font-editorial promise-quote">
+                      &ldquo;Pure bhi, Hygienic bhi &mdash; hospitality in every detail.&rdquo;
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 09: CONTACT & BOOKING -->
+      <section id="contact" class="section section-aquamist">
+        <div class="container">
+          <div class="grid-12 gap-xl">
+            <div class="col-span-5 flex-col-between">
+              <div>
+                <p class="eyebrow eyebrow-forest">09 &mdash; Reservations &amp; Private Inquiries</p>
+                <h2 class="font-editorial section-title">
+                  Reserve Your <span class="italic text-coral">Extraordinary</span> Date.
+                </h2>
+                <p class="body-copy mt-md">
+                  Share the occasion you are envisioning. Send your inquiry directly to our
+                  celebration directors by email or share it instantly via WhatsApp.
+                </p>
+
+                <div class="mt-lg stack-sm">
+                  <span class="eyebrow-xs muted">Direct Concierge Emails</span>
+
+                  <a href="mailto:director@craftedcelebration.in" class="email-card">
+                    <div class="email-icon"><i data-lucide="mail"></i></div>
+                    <div>
+                      <span class="email-sub">Email Inquiry</span>
+                      <span class="email-addr">director@craftedcelebration.in</span>
+                    </div>
+                  </a>
+
+                  <a href="mailto:goyal.abhishek03@gmail.com" class="email-card">
+                    <div class="email-icon"><i data-lucide="mail"></i></div>
+                    <div>
+                      <span class="email-sub">Email Inquiry</span>
+                      <span class="email-addr">goyal.abhishek03@gmail.com</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div class="year-round-card mt-lg">
+                <p class="font-editorial text-2xl font-semibold">Celebrations Hosted Year-Round</p>
+                <p class="body-copy-sm mt-xs">
+                  Luxury Resort Stays &bull; Swimming Pool &amp; Pool Parties &bull; Fine
+                  Dining &bull; Grand Weddings &bull; Birthdays &bull; Corporate &amp; Family
+                  Functions
+                </p>
+              </div>
+            </div>
+
+            <div class="col-span-7">
+              <form id="booking-form" class="booking-form-card" novalidate>
+                <div class="form-header">
+                  <div>
+                    <span class="eyebrow-xs">Concierge Inquiry Form</span>
+                    <h3 class="font-editorial form-heading">Tell Us About Your Occasion</h3>
+                  </div>
+                  <button type="button" id="copy-summary-btn" class="btn-copy">
+                    <i data-lucide="copy" class="icon-xs"></i>
+                    <span>Copy Summary</span>
+                  </button>
+                </div>
+
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="fullName">Full Name *</label>
+                    <input id="fullName" name="fullName" type="text" required placeholder="Your full name" />
+                  </div>
+                  <div class="field">
+                    <label for="phone">Phone Number</label>
+                    <input id="phone" name="phone" type="tel" placeholder="Your contact number" />
+                  </div>
+                  <div class="field">
+                    <label for="email">Email Address</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com" />
+                  </div>
+                  <div class="field">
+                    <label for="eventType">Event Type</label>
+                    <select id="eventType" name="eventType">
+                      <option value="Wedding & Reception">Wedding &amp; Reception</option>
+                      <option value="Pre-Wedding Celebration">Pre-Wedding Celebration</option>
+                      <option value="Birthday Celebration">Birthday Celebration</option>
+                      <option value="Pool Party">Pool Party</option>
+                      <option value="Corporate Event">Corporate Event</option>
+                      <option value="Private Party">Private Party</option>
+                      <option value="Family Function">Family Function</option>
+                      <option value="Resort Stay & Dining">Resort Stay &amp; Dining</option>
+                      <option value="Custom Celebration">Custom Celebration</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="eventDate"><i data-lucide="calendar" class="icon-xs text-gold"></i> Event Date</label>
+                    <input id="eventDate" name="eventDate" type="date" />
+                  </div>
+                  <div class="field">
+                    <label for="guests"><i data-lucide="users" class="icon-xs text-aqua"></i> Number of Guests</label>
+                    <input id="guests" name="guests" type="number" min="1" placeholder="Estimated guest count" />
+                  </div>
+                  <div class="field field-full">
+                    <label for="message">Message &amp; Preferences</label>
+                    <textarea
+                      id="message"
+                      name="message"
+                      rows="4"
+                      placeholder="Tell us about your preferred spaces (swimming pool, wedding hall, restaurant dining, birthday setup) or any special arrangements..."
+                    ></textarea>
+                  </div>
+                </div>
+
+                <p id="form-error" class="form-error hidden"></p>
+                <div id="form-success" class="form-success hidden">
+                  <i data-lucide="check-circle-2" class="icon-sm"></i>
+                  <span>
+                    Your inquiry details have been prepared for dispatch to
+                    <strong>director@craftedcelebration.in</strong> and
+                    <strong>goyal.abhishek03@gmail.com</strong>.
+                  </span>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-coral btn-lg flex-1">
+                    <i data-lucide="send" class="icon-sm"></i>
+                    <span>Send Email Inquiry</span>
+                  </button>
+                  <button type="button" id="whatsapp-btn" class="btn btn-sage-outline btn-lg flex-1">
+                    <i data-lucide="message-circle" class="icon-sm"></i>
+                    <span>WhatsApp Inquiry</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="gallery-lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close lightbox">
+        <i data-lucide="x"></i>
+      </button>
+      <button type="button" id="lightbox-prev" class="lightbox-nav lightbox-prev" aria-label="Previous image">
+        <i data-lucide="chevron-left"></i>
+      </button>
+      <button type="button" id="lightbox-next" class="lightbox-nav lightbox-next" aria-label="Next image">
+        <i data-lucide="chevron-right"></i>
+      </button>
+
+      <div class="lightbox-dialog">
+        <div class="lightbox-media">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+        <div class="lightbox-footer">
+          <div>
+            <span id="lightbox-cat" class="eyebrow-xs text-gold-light"></span>
+            <h3 id="lightbox-title" class="font-editorial text-ivory text-2xl"></h3>
+            <p id="lightbox-caption" class="text-ivory-soft text-sm"></p>
+          </div>
+          <span id="lightbox-counter" class="lightbox-counter"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="brand-row">
+              <div class="footer-logo-box">
+                <img src="./media/foodie-logo.png" alt="Foodie Resort" />
+              </div>
+              <div>
+                <h3 class="font-editorial footer-brand-name">Foodie Resort</h3>
+                <p class="footer-tagline">Pure bhi, Hygienic bhi. &bull; Crafted Celebration</p>
+              </div>
+            </div>
+            <p class="footer-desc">
+              An extraordinary destination crafted for luxury resort escapes, serene
+              poolside afternoons, fine dining, weddings, birthdays, and private events.
+            </p>
+            <div class="social-row">
+              <a href="#contact" data-nav="#contact" aria-label="Instagram (Coming Soon)"><i data-lucide="instagram"></i></a>
+              <a href="#contact" data-nav="#contact" aria-label="Facebook (Coming Soon)"><i data-lucide="facebook"></i></a>
+              <a href="#contact" data-nav="#contact" aria-label="YouTube (Coming Soon)"><i data-lucide="youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home" data-nav="#home">Home</a></li>
+              <li><a href="#about" data-nav="#about">About Us</a></li>
+              <li><a href="#gallery" data-nav="#gallery">Gallery</a></li>
+              <li><a href="#contact" data-nav="#contact">Contact &amp; Booking</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Experiences</h4>
+            <ul>
+              <li><a href="#experiences" data-nav="#experiences">Luxury Resort</a></li>
+              <li><a href="#swimming-pool" data-nav="#swimming-pool">Swimming Pool</a></li>
+              <li><a href="#restaurant" data-nav="#restaurant">Restaurant &amp; Dining</a></li>
+              <li><a href="#weddings" data-nav="#weddings">Grand Wedding Hall</a></li>
+              <li><a href="#birthdays" data-nav="#birthdays">Birthday Celebrations</a></li>
+              <li><a href="#celebrations" data-nav="#celebrations">Private &amp; Corporate Events</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Concierge &amp; Bookings</h4>
+            <div class="footer-emails">
+              <a href="mailto:director@craftedcelebration.in">
+                <i data-lucide="mail" class="icon-xs"></i> director@craftedcelebration.in
+              </a>
+              <a href="mailto:goyal.abhishek03@gmail.com">
+                <i data-lucide="mail" class="icon-xs"></i> goyal.abhishek03@gmail.com
+              </a>
+            </div>
+            <button type="button" class="btn-back-top" data-nav="#home">
+              <span>Back to Top</span>
+              <i data-lucide="arrow-up" class="icon-xs"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="footer-year"></span> Foodie Resort &amp; Crafted Celebration. All rights reserved.</p>
+          <p>Resort &bull; Restaurant &bull; Wedding Hall &bull; Celebrations</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
